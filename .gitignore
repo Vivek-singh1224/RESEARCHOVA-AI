@@ -1,0 +1,65 @@
+# ==========================================
+# RESEARCHOVA AI - Git Ignore Configuration
+# ==========================================
+
+# 1. Environment variables and API keys
+.env
+.env.*
+!.env.example
+*.env
+
+# 2. Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# 3. Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# 4. Streamlit secrets
+.streamlit/secrets.toml
+
+# 5. IDE configuration
+.vscode/
+.idea/
+
+# 6. Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 7. Testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 8. Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 9. Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 10. Log files
+*.log
+logs/
+
+# 11. Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+
+# 12. Local databases (if used)
+*.db
+*.sqlite
+*.sqlite3
